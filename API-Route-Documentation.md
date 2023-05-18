@@ -85,7 +85,7 @@
 * Body: none
 
 
-
+# Channels
 
 ## GET All Channels
 
@@ -103,7 +103,7 @@
 * URL: /api/server/:id/channel/:id
 * Body: none
 
-## Edit a server
+## Edit a Channel
 
 * Require Authentication: true
 
@@ -118,12 +118,13 @@
     }
     ```
 
-## Delete a server
+## Delete a Channel
 
 * Method: DELETE
 * URL: /api/server/:id/channel/:id
 * Body: none
 
+# Friend
 
 ## Get All Friend
 
@@ -141,6 +142,7 @@
 * URL: /api/friend/:id
 * Body: none
 
+# Direct Message
 
 ## GET A Direct Message
 
