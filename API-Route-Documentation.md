@@ -142,6 +142,13 @@
 * URL: /api/friend/:id
 * Body: none
 
+## Delete a Friend
+
+* Method: DELETE
+* URL: /api/friend/:id
+* Body: none
+
+
 # Direct Message
 
 ## GET A Direct Message
@@ -151,3 +158,10 @@
 * Method: GET
 * URL: /api/friend/:id/messages
 * Body: none
+
+## Delete a Message
+
+* Method: DELETE
+* URL: /api/friend/:id/messages/:id
+* Body: none
+
